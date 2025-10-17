@@ -1,0 +1,77 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+body { background: linear-gradient(135deg, #a1c4fd, #c2e9fb); color: #333; }
+
+header {
+  background: #0078ff;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover, .active { color: #ffeb3b; }
+
+.hero, .form-section, .about-section, .contact-section, .dashboard-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.btn {
+  background: #0078ff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+.btn:hover { background: #005fcc; }
+
+input, textarea, select {
+  width: 80%;
+  margin: 8px auto;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  display: block;
+}
+
+button.btn { width: 84%; }
+
+footer {
+  background: #0078ff;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0; left: 0; width: 100%;
+}
+
+table {
+  margin: 20px auto;
+  width: 90%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+  nav a { display: block; margin: 8px 0; }
+  footer { position: relative; }
+}
